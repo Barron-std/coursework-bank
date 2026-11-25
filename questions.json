@@ -1,6 +1,6 @@
 {
   "title": "图论与密码学题库",
-  "date": "2026-11-16",
+  "date": "2026-11-25",
   "questions": [
     {
       "id": "405618707",
@@ -17,7 +17,8 @@
       "courseName": "图论",
       "section": "graph:2.2",
       "sourceIds": [
-        "chapter-2.2"
+        "chapter-2.2",
+        "graph-work-connectivity"
       ],
       "platformAnswer": "D",
       "answer": "D",
@@ -25,7 +26,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "完全二部图 的边数为（ ）。 \n                                             A、 mn-1 \n                                                                         B、 m+n \n                                                                         C、 m+n-1 \n                                                                                                             D、 mn \n                                                                             D 完全二部图两侧每对顶点之间恰有一条边，共 mn 条。  图论章节测验 · 2.2 图的连通性"
+      "searchText": "完全二部图 的边数为（ ）。 \n                                             A、 mn-1 \n                                                                         B、 m+n \n                                                                         C、 m+n-1 \n                                                                                                             D、 mn \n                                                                             D 完全二部图两侧每对顶点之间恰有一条边，共 mn 条。  图论章节测验 · 2.2 图的连通性 图论独立作业 · 图的连通性"
     },
     {
       "id": "405618708",
@@ -42,7 +43,8 @@
       "courseName": "图论",
       "section": "graph:2.2",
       "sourceIds": [
-        "chapter-2.2"
+        "chapter-2.2",
+        "graph-work-connectivity"
       ],
       "platformAnswer": "D",
       "answer": "D",
@@ -50,7 +52,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "下面哪个不是二部图？ \n                                             A、 \n                                                                         B、 \n                                                                         C、 \n                                                                                                             D、 \n                                                                             D 二部图不含奇圈；带一条对角线的四边形包含三角形。  图论章节测验 · 2.2 图的连通性"
+      "searchText": "下面哪个不是二部图？ \n                                             A、 \n                                                                         B、 \n                                                                         C、 \n                                                                                                             D、 \n                                                                             D 二部图不含奇圈；带一条对角线的四边形包含三角形。  图论章节测验 · 2.2 图的连通性 图论独立作业 · 图的连通性"
     },
     {
       "id": "405618709",
@@ -67,7 +69,8 @@
       "courseName": "图论",
       "section": "graph:2.2",
       "sourceIds": [
-        "chapter-2.2"
+        "chapter-2.2",
+        "graph-work-connectivity"
       ],
       "platformAnswer": "C",
       "answer": "C",
@@ -75,7 +78,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "若 是一个3-正则二部图，下面哪个成立？ \n                                             A、 |X|>|Y| \n                                                                         B、 无法确定 \n                                                                                                             C、 |X|=|Y| \n                                                                                                     D、 |X|<|Y| \n                                                 C 分别从两侧数边：3|X|=|E|=3|Y|，所以两侧顶点数相等。  图论章节测验 · 2.2 图的连通性"
+      "searchText": "若 是一个3-正则二部图，下面哪个成立？ \n                                             A、 |X|>|Y| \n                                                                         B、 无法确定 \n                                                                                                             C、 |X|=|Y| \n                                                                                                     D、 |X|<|Y| \n                                                 C 分别从两侧数边：3|X|=|E|=3|Y|，所以两侧顶点数相等。  图论章节测验 · 2.2 图的连通性 图论独立作业 · 图的连通性"
     },
     {
       "id": "405618710",
@@ -92,7 +95,8 @@
       "courseName": "图论",
       "section": "graph:2.2",
       "sourceIds": [
-        "chapter-2.2"
+        "chapter-2.2",
+        "graph-work-connectivity"
       ],
       "platformAnswer": "B",
       "answer": "B",
@@ -100,7 +104,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "下列哪些图是二部图？ \n                                             A、 \n                                                                                                             B、 \n                                                                                                     C、 \n                                                                         D、 \n                                                 B 梯形网格可交替染两色；其余选项含奇圈。交叉处只有标明的点才是顶点。  图论章节测验 · 2.2 图的连通性"
+      "searchText": "下列哪些图是二部图？ \n                                             A、 \n                                                                                                             B、 \n                                                                                                     C、 \n                                                                         D、 \n                                                 B 梯形网格可交替染两色；其余选项含奇圈。交叉处只有标明的点才是顶点。  图论章节测验 · 2.2 图的连通性 图论独立作业 · 图的连通性"
     },
     {
       "id": "405618711",
@@ -117,7 +121,8 @@
       "courseName": "图论",
       "section": "graph:2.2",
       "sourceIds": [
-        "chapter-2.2"
+        "chapter-2.2",
+        "graph-work-connectivity"
       ],
       "platformAnswer": "AB",
       "answer": "AB",
@@ -125,7 +130,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "判断图三个图中，哪些是二部图？ \n \n                                                                                 A、 (a) \n                                                                                                                                         B、 (b) \n                                                                                                     C、 (c) \n                                                 AB (a)、(b)可二染色；(c)含奇圈。  图论章节测验 · 2.2 图的连通性"
+      "searchText": "判断图三个图中，哪些是二部图？ \n \n                                                                                 A、 (a) \n                                                                                                                                         B、 (b) \n                                                                                                     C、 (c) \n                                                 AB (a)、(b)可二染色；(c)含奇圈。  图论章节测验 · 2.2 图的连通性 图论独立作业 · 图的连通性"
     },
     {
       "id": "405618712",
@@ -142,7 +147,8 @@
       "courseName": "图论",
       "section": "graph:2.2",
       "sourceIds": [
-        "chapter-2.2"
+        "chapter-2.2",
+        "graph-work-connectivity"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -150,7 +156,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "二部图一定不含奇圈。  对 二部图中的路在两个部集之间交替，闭合圈只能有偶数条边。  图论章节测验 · 2.2 图的连通性"
+      "searchText": "二部图一定不含奇圈。  对 二部图中的路在两个部集之间交替，闭合圈只能有偶数条边。  图论章节测验 · 2.2 图的连通性 图论独立作业 · 图的连通性"
     },
     {
       "id": "405618681",
@@ -167,7 +173,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "B",
       "answer": "B",
@@ -175,7 +182,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "\n 有向图D如上图所示，D的邻接矩阵A=(  ). \n                                             A、 \n                                                                                                             B、 \n                                                                                                     C、 \n                                                                         D、 \n                                                 B A 的第 i 行、第 j 列记录从顶点 i 到顶点 j 的有向边条数，自环计在对角线上。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "\n 有向图D如上图所示，D的邻接矩阵A=(  ). \n                                             A、 \n                                                                                                             B、 \n                                                                                                     C、 \n                                                                         D、 \n                                                 B A 的第 i 行、第 j 列记录从顶点 i 到顶点 j 的有向边条数，自环计在对角线上。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618682",
@@ -192,7 +199,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "C",
       "answer": "C",
@@ -200,7 +208,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "\n 有向图D如图上所示，D 中 到 长度为4 的通路数为多少？ \n \n                                             A、 2 \n                                                                         B、 3 \n                                                                                                             C、 4 \n                                                                                                     D、 5 \n                                                 C 邻接矩阵的四次方中，对应起点和终点的元素是 4。这里的通路允许重复经过顶点或边。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "\n 有向图D如图上所示，D 中 到 长度为4 的通路数为多少？ \n \n                                             A、 2 \n                                                                         B、 3 \n                                                                                                             C、 4 \n                                                                                                     D、 5 \n                                                 C 邻接矩阵的四次方中，对应起点和终点的元素是 4。这里的通路允许重复经过顶点或边。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618683",
@@ -217,7 +225,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "B",
       "answer": "B",
@@ -225,7 +234,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "\n 有向图D如图上所示，D 中 到自身长度为3 的回路数为多少？ \n \n                                             A、 0 \n                                                                                                             B、 1 \n                                                                                                     C、 2 \n                                                                         D、 3 \n                                                 B A³ 对应的对角元素为 1，表示该顶点到自身长为 3 的通路数。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "\n 有向图D如图上所示，D 中 到自身长度为3 的回路数为多少？ \n \n                                             A、 0 \n                                                                                                             B、 1 \n                                                                                                     C、 2 \n                                                                         D、 3 \n                                                 B A³ 对应的对角元素为 1，表示该顶点到自身长为 3 的通路数。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618684",
@@ -242,7 +251,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "D",
       "answer": "D",
@@ -250,7 +260,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "\n 有向图D如上图所示，D 中长度为4 的通路总数为多少？ \n                                             A、 3 \n                                                                         B、 14 \n                                                                         C、 15 \n                                                                                                             D、 16 \n                                                                             D A⁴ 全部元素之和为 16。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "\n 有向图D如上图所示，D 中长度为4 的通路总数为多少？ \n                                             A、 3 \n                                                                         B、 14 \n                                                                         C、 15 \n                                                                                                             D、 16 \n                                                                             D A⁴ 全部元素之和为 16。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618685",
@@ -267,7 +277,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "C",
       "answer": "C",
@@ -275,7 +286,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "\n 有向图D如上图所示，D 中长度为4 的回路总数为多少？ \n                                             A、 1 \n                                                                         B、 2 \n                                                                                                             C、 3 \n                                                                                                     D、 4 \n                                                 C A⁴ 的迹为 3，即从各个起点出发的闭合通路计数之和；不再按旋转去重。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "\n 有向图D如上图所示，D 中长度为4 的回路总数为多少？ \n                                             A、 1 \n                                                                         B、 2 \n                                                                                                             C、 3 \n                                                                                                     D、 4 \n                                                 C A⁴ 的迹为 3，即从各个起点出发的闭合通路计数之和；不再按旋转去重。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618686",
@@ -292,7 +303,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "C",
       "answer": "C",
@@ -300,7 +312,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "\n 有向图D如上图所示，D 中长度小于等于4 的通路条数为多少？ \n                                             A、 7 \n                                                                         B、 36 \n                                                                                                             C、 46 \n                                                                                                     D、 56 \n                                                 C 长度 1、2、3、4 的通路总数分别为 7、10、13、16，合计 46。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "\n 有向图D如上图所示，D 中长度小于等于4 的通路条数为多少？ \n                                             A、 7 \n                                                                         B、 36 \n                                                                                                             C、 46 \n                                                                                                     D、 56 \n                                                 C 长度 1、2、3、4 的通路总数分别为 7、10、13、16，合计 46。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618687",
@@ -317,7 +329,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "B",
       "answer": "B",
@@ -325,7 +338,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "设G为n个顶点m条边的无向简单图，可构成邻接矩阵的数目为（  )。 \n \n                                             A、 n! \n                                                                                                             B、 \n                                                                                                     C、 \n                                                                         D、 \n                                                 B 在有标号的 n 个顶点之间共有 n(n−1)/2 个可选无向边位置，选其中 m 个即可。题目并非询问固定图重排顶点的个数。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "设G为n个顶点m条边的无向简单图，可构成邻接矩阵的数目为（  )。 \n \n                                             A、 n! \n                                                                                                             B、 \n                                                                                                     C、 \n                                                                         D、 \n                                                 B 在有标号的 n 个顶点之间共有 n(n−1)/2 个可选无向边位置，选其中 m 个即可。题目并非询问固定图重排顶点的个数。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618688",
@@ -342,7 +355,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -350,7 +364,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "无向简单图的邻接矩阵每行元素之和等于结点的度。  对 无向简单图中，一行中的每个 1 对应该顶点的一条关联边。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "无向简单图的邻接矩阵每行元素之和等于结点的度。  对 无向简单图中，一行中的每个 1 对应该顶点的一条关联边。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618689",
@@ -367,7 +381,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -375,7 +390,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "无向简单图的邻接矩阵一定是对称矩阵。  对 无向边的两个端点互相邻接，因此 aᵢⱼ=aⱼᵢ。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "无向简单图的邻接矩阵一定是对称矩阵。  对 无向边的两个端点互相邻接，因此 aᵢⱼ=aⱼᵢ。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618690",
@@ -392,7 +407,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "错",
       "answer": "错",
@@ -400,7 +416,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "无环有向图的关联矩阵每行-1的个数是该点的出度。  错 本课程有向关联矩阵采用出发端 +1、到达端 −1；−1 的个数对应入度。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "无环有向图的关联矩阵每行-1的个数是该点的出度。  错 本课程有向关联矩阵采用出发端 +1、到达端 −1；−1 的个数对应入度。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618691",
@@ -417,7 +433,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -425,7 +442,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "无向简单图的关联矩阵是0-1矩阵。  对 无向简单图的关联矩阵只记录顶点是否与边关联，元素为 0 或 1。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "无向简单图的关联矩阵是0-1矩阵。  对 无向简单图的关联矩阵只记录顶点是否与边关联，元素为 0 或 1。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618692",
@@ -442,7 +459,8 @@
       "courseName": "图论",
       "section": "graph:2.3",
       "sourceIds": [
-        "chapter-2.3"
+        "chapter-2.3",
+        "graph-work-matrices"
       ],
       "platformAnswer": "错",
       "answer": "错",
@@ -450,7 +468,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "若有向图D的邻接矩阵为 ，则图D是强连通图。  错 图中存在无法从其余顶点到达的顶点，因而不强连通。  图论章节测验 · 2.3 图的矩阵表示"
+      "searchText": "若有向图D的邻接矩阵为 ，则图D是强连通图。  错 图中存在无法从其余顶点到达的顶点，因而不强连通。  图论章节测验 · 2.3 图的矩阵表示 图论独立作业 · 图的矩阵表示"
     },
     {
       "id": "405618693",
@@ -467,7 +485,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "C",
       "answer": "C",
@@ -475,7 +494,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "哈密尔顿回路是（ ）。 \n                                             A、 路径 \n                                                                         B、 简单回路 \n                                                                                                             C、 既是圈也是简单回路 \n                                                                                                     D、 既非圈也非简单回路 \n                                                 C 哈密尔顿回路经过每个顶点恰好一次后返回起点，既是圈，也是简单回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "哈密尔顿回路是（ ）。 \n                                             A、 路径 \n                                                                         B、 简单回路 \n                                                                                                             C、 既是圈也是简单回路 \n                                                                                                     D、 既非圈也非简单回路 \n                                                 C 哈密尔顿回路经过每个顶点恰好一次后返回起点，既是圈，也是简单回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618694",
@@ -492,7 +511,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "B",
       "answer": "B",
@@ -500,7 +520,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "欧拉回路是（ ）。 \n                                             A、 路径 \n                                                                                                             B、 简单回路 \n                                                                                                     C、 既是圈也是简单回路 \n                                                                         D、 既非基本回路也非简单回路 \n                                                 B 欧拉回路要求每条边恰走一次，顶点可以重复，因此一般只保证是简单回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "欧拉回路是（ ）。 \n                                             A、 路径 \n                                                                                                             B、 简单回路 \n                                                                                                     C、 既是圈也是简单回路 \n                                                                         D、 既非基本回路也非简单回路 \n                                                 B 欧拉回路要求每条边恰走一次，顶点可以重复，因此一般只保证是简单回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618695",
@@ -517,7 +537,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "D",
       "answer": "D",
@@ -525,7 +546,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "设G 是n个顶点m条边的欧拉图，则n, m有关系（ ）。 \n                                             A、 n=m \n                                                                         B、 n, m 的奇偶性必相同 \n                                                                         C、 n, m 的奇偶性必相反 \n                                                                                                             D、 n, m 的奇偶性既可相同也可相反 \n                                                                             D 顶点数与边数的奇偶性没有这种必然约束，例如奇圈和偶圈都可以是欧拉图。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "设G 是n个顶点m条边的欧拉图，则n, m有关系（ ）。 \n                                             A、 n=m \n                                                                         B、 n, m 的奇偶性必相同 \n                                                                         C、 n, m 的奇偶性必相反 \n                                                                                                             D、 n, m 的奇偶性既可相同也可相反 \n                                                                             D 顶点数与边数的奇偶性没有这种必然约束，例如奇圈和偶圈都可以是欧拉图。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618696",
@@ -542,7 +563,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "D",
       "answer": "D",
@@ -550,7 +572,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于下图中说法正确的是？ \n \n                                             A、 图(a)和图(b)都是哈密顿图。 \n                                                                         B、 图(a)和图(b)都不是哈密顿图。 \n                                                                         C、 图(a)是哈密顿图，图(b)不是哈密顿图。 \n                                                                                                             D、 图(a)不是哈密顿图，图(b)是哈密顿图。 \n                                                                             D 图(a)不能构造经过所有顶点一次的回路；图(b)可以。保留原图供核对。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "关于下图中说法正确的是？ \n \n                                             A、 图(a)和图(b)都是哈密顿图。 \n                                                                         B、 图(a)和图(b)都不是哈密顿图。 \n                                                                         C、 图(a)是哈密顿图，图(b)不是哈密顿图。 \n                                                                                                             D、 图(a)不是哈密顿图，图(b)是哈密顿图。 \n                                                                             D 图(a)不能构造经过所有顶点一次的回路；图(b)可以。保留原图供核对。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618697",
@@ -567,7 +589,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "错",
       "answer": "错",
@@ -575,7 +598,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "若有向图D是强连通图，则D必为欧拉图。  错 强连通只保证可达性，不能保证每个顶点的入度等于出度。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "若有向图D是强连通图，则D必为欧拉图。  错 强连通只保证可达性，不能保证每个顶点的入度等于出度。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618698",
@@ -592,7 +615,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -600,7 +624,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "若有向图D是欧拉图，则D必为强连通图。 \n  对 欧拉回路沿方向包含全部边，由此可以沿回路在相关顶点之间互相到达。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "若有向图D是欧拉图，则D必为强连通图。 \n  对 欧拉回路沿方向包含全部边，由此可以沿回路在相关顶点之间互相到达。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618699",
@@ -617,7 +641,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "错",
       "answer": "错",
@@ -625,7 +650,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "是哈密尔顿图。  错 完整的充分条件应为 Kₙ 且 n≥3。原题未限定 n，K₁、K₂ 构成边界反例。 Kₙ 在 n≥3 时是哈密尔顿图。题面缺少 n≥3，平台接受“错”。 图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "是哈密尔顿图。  错 完整的充分条件应为 Kₙ 且 n≥3。原题未限定 n，K₁、K₂ 构成边界反例。 Kₙ 在 n≥3 时是哈密尔顿图。题面缺少 n≥3，平台接受“错”。 图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618700",
@@ -642,7 +667,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -650,7 +676,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "不是哈密尔顿图。  对 二部图中回路交替经过两侧顶点；5 与 3 不等，无法形成哈密尔顿回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "不是哈密尔顿图。  对 二部图中回路交替经过两侧顶点；5 与 3 不等，无法形成哈密尔顿回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618701",
@@ -667,7 +693,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -675,7 +702,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "无向图 G  有一条欧拉通路，当且仅当 G  连通且有零个或两个奇度结点.  对 欧拉通路可由零个或两个奇度顶点的连通无向图刻画。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "无向图 G  有一条欧拉通路，当且仅当 G  连通且有零个或两个奇度结点.  对 欧拉通路可由零个或两个奇度顶点的连通无向图刻画。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618702",
@@ -692,7 +719,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -700,7 +728,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "设二部图 ,  且   则 是G为哈密尔顿图的必要不充分条件。  对 两侧顶点数相等是必要条件，但不能单独保证存在哈密尔顿回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "设二部图 ,  且   则 是G为哈密尔顿图的必要不充分条件。  对 两侧顶点数相等是必要条件，但不能单独保证存在哈密尔顿回路。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618703",
@@ -717,7 +745,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "错",
       "answer": "错",
@@ -725,7 +754,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "设二部图 ,  且   若G为半哈密尔顿图，则 。  错 半哈密尔顿图的两侧顶点数可以相等，也可以相差 1；不一定必须相差 1。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "设二部图 ,  且   若G为半哈密尔顿图，则 。  错 半哈密尔顿图的两侧顶点数可以相等，也可以相差 1；不一定必须相差 1。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618704",
@@ -742,7 +771,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "1-B 2-B 3-B 4-B",
       "answer": "1-B 2-B 3-B 4-B",
@@ -750,7 +780,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "请给下列各图归类。 \n    \n                    \n                \n                     \n                          第一组数据 \n                                                     \n                                 1、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 2、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 3、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 4、 \n                                \n                                     \n                                \n                             \n                                             \n                     \n                          第二组数据 \n                                                     \n                                 A、 \n                                \n                                     欧拉图 \n                                \n                             \n                                                     \n                                 B、 \n                                \n                                     非欧拉图 \n                                \n                             \n                                             \n                     \n                     \n                \n                                \n                \n                \n            \n            \n 1-B 2-B 3-B 4-B 四个图均不能满足欧拉图的连通且各顶点偶度条件；最后一个网格存在两个奇度顶点。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "请给下列各图归类。 \n    \n                    \n                \n                     \n                          第一组数据 \n                                                     \n                                 1、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 2、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 3、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 4、 \n                                \n                                     \n                                \n                             \n                                             \n                     \n                          第二组数据 \n                                                     \n                                 A、 \n                                \n                                     欧拉图 \n                                \n                             \n                                                     \n                                 B、 \n                                \n                                     非欧拉图 \n                                \n                             \n                                             \n                     \n                     \n                \n                                \n                \n                \n            \n            \n 1-B 2-B 3-B 4-B 四个图均不能满足欧拉图的连通且各顶点偶度条件；最后一个网格存在两个奇度顶点。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618705",
@@ -767,7 +797,8 @@
       "courseName": "图论",
       "section": "graph:2.4",
       "sourceIds": [
-        "chapter-2.4"
+        "chapter-2.4",
+        "graph-work-euler-hamilton"
       ],
       "platformAnswer": "1-A 2-B 3-A 4-B",
       "answer": "1-A 2-B 3-A 4-B",
@@ -775,7 +806,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "请给下列各图归类。 \n    \n                    \n                \n                     \n                          第一组数据 \n                                                     \n                                 1、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 2、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 3、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 4、 \n                                \n                                     \n                                \n                             \n                                             \n                     \n                          第二组数据 \n                                                     \n                                 A、 \n                                \n                                     哈密尔顿图 \n                                \n                             \n                                                     \n                                 B、 \n                                \n                                     非哈密尔顿图 \n                                \n                             \n                                             \n                     \n                     \n                \n                                \n                \n                \n            \n            \n 1-A 2-B 3-A 4-B 依次为四点多重图、彼得森图、立方体图和最后一个图。前者及立方体图有哈密尔顿回路，其余两个没有。  图论章节测验 · 2.4 欧拉图与哈密尔顿图"
+      "searchText": "请给下列各图归类。 \n    \n                    \n                \n                     \n                          第一组数据 \n                                                     \n                                 1、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 2、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 3、 \n                                \n                                     \n                                \n                             \n                                                     \n                                 4、 \n                                \n                                     \n                                \n                             \n                                             \n                     \n                          第二组数据 \n                                                     \n                                 A、 \n                                \n                                     哈密尔顿图 \n                                \n                             \n                                                     \n                                 B、 \n                                \n                                     非哈密尔顿图 \n                                \n                             \n                                             \n                     \n                     \n                \n                                \n                \n                \n            \n            \n 1-A 2-B 3-A 4-B 依次为四点多重图、彼得森图、立方体图和最后一个图。前者及立方体图有哈密尔顿回路，其余两个没有。  图论章节测验 · 2.4 欧拉图与哈密尔顿图 图论独立作业 · 欧拉图与哈密尔顿图"
     },
     {
       "id": "405618851",
@@ -1436,7 +1467,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "CDE",
       "answer": "CDE",
@@ -1444,7 +1476,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "下列选项中那些是下图的独立集（）。 \n \n                                             A、 \n                                                                         B、 \n                                                                                                             C、 \n                                                                                                                                         D、 \n                                                                                                                                         E、 \n                                                                             CDE 独立集中的顶点不能相邻；逐对检查，C、D、E 满足。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "下列选项中那些是下图的独立集（）。 \n \n                                             A、 \n                                                                         B、 \n                                                                                                             C、 \n                                                                                                                                         D、 \n                                                                                                                                         E、 \n                                                                             CDE 独立集中的顶点不能相邻；逐对检查，C、D、E 满足。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619108",
@@ -1461,7 +1493,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "ABC",
       "answer": "ABC",
@@ -1469,7 +1502,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "下列选项中那些是下图的团（）。 \n \n                                                                                 A、 \n                                                                                                                                         B、 \n                                                                                                                                         C、 \n                                                                                                     D、 \n                                                 ABC 团的诱导子图必须完全；单个顶点也可构成团，故 A、B、C 均可。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "下列选项中那些是下图的团（）。 \n \n                                                                                 A、 \n                                                                                                                                         B、 \n                                                                                                                                         C、 \n                                                                                                     D、 \n                                                 ABC 团的诱导子图必须完全；单个顶点也可构成团，故 A、B、C 均可。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619109",
@@ -1486,7 +1519,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "AC",
       "answer": "AC",
@@ -1494,7 +1528,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的极小边覆盖S，下列说法正确的是（）。 \n                                                                                 A、 S非空。 \n \n                                                                                                     B、 在S中加入图G中任意一条不属于S的边，必至少与S中的某条边关联。 \n \n                                                                                                             C、 S去掉任意一条边后不是边覆盖。 \n \n                                                                                                     D、 极小边覆盖是唯一的。 \n \n                                                 AC 极小边覆盖删掉任何一条边后就不能覆盖所有顶点。平台接受 AC；B 在通常边覆盖定义下也可推出，见注意说明。 平台参考答案为 AC。但边覆盖中每个顶点均关联集合中的边，因此额外一条边至少与集合中的边相邻，B 在通常定义下也成立。 图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的极小边覆盖S，下列说法正确的是（）。 \n                                                                                 A、 S非空。 \n \n                                                                                                     B、 在S中加入图G中任意一条不属于S的边，必至少与S中的某条边关联。 \n \n                                                                                                             C、 S去掉任意一条边后不是边覆盖。 \n \n                                                                                                     D、 极小边覆盖是唯一的。 \n \n                                                 AC 极小边覆盖删掉任何一条边后就不能覆盖所有顶点。平台接受 AC；B 在通常边覆盖定义下也可推出，见注意说明。 平台参考答案为 AC。但边覆盖中每个顶点均关联集合中的边，因此额外一条边至少与集合中的边相邻，B 在通常定义下也成立。 图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619110",
@@ -1511,7 +1545,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "C",
       "answer": "C",
@@ -1519,7 +1554,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "下列关于图G的边覆盖S说法正确的是（）。 \n                                             A、 S可以为空。 \n \n                                                                         B、 S中的任意两条边相邻。 \n \n                                                                                                             C、 G中的任意一个结点与S中的至少一条边关联。 \n \n                                                                                                     D、 S中的边覆盖是唯一的。 \n \n                                                 C 边覆盖要求每个顶点至少关联集合中的一条边；不要求集合中的边彼此相邻。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "下列关于图G的边覆盖S说法正确的是（）。 \n                                             A、 S可以为空。 \n \n                                                                         B、 S中的任意两条边相邻。 \n \n                                                                                                             C、 G中的任意一个结点与S中的至少一条边关联。 \n \n                                                                                                     D、 S中的边覆盖是唯一的。 \n \n                                                 C 边覆盖要求每个顶点至少关联集合中的一条边；不要求集合中的边彼此相邻。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619111",
@@ -1536,7 +1571,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "AB",
       "answer": "AB",
@@ -1544,7 +1580,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的团T,下列说法正确的是（）。 \n                                                                                 A、 T中任意两个点都相邻。 \n \n                                                                                                                                         B、 G[T]是完全图。 \n \n                                                                                                     C、 G中的任意一条边至少有一个结点点属于T。 \n \n                                                                         D、 T可以是空集。 \n                                                 AB 团中的任意两顶点相邻，等价于诱导子图完全。平台采用非空团的约定。 平台不接受空团；采用允许空团的教材时，D 的判断会不同。 图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的团T,下列说法正确的是（）。 \n                                                                                 A、 T中任意两个点都相邻。 \n \n                                                                                                                                         B、 G[T]是完全图。 \n \n                                                                                                     C、 G中的任意一条边至少有一个结点点属于T。 \n \n                                                                         D、 T可以是空集。 \n                                                 AB 团中的任意两顶点相邻，等价于诱导子图完全。平台采用非空团的约定。 平台不接受空团；采用允许空团的教材时，D 的判断会不同。 图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619112",
@@ -1561,7 +1597,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "AB",
       "answer": "AB",
@@ -1569,7 +1606,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的极大团下列说法正确的是（）。 \n                                                                                 A、 极大团是图G的顶点集的非空子集。 \n \n                                                                                                                                         B、 S是G的极大团当且仅当S是图G的补图的极大独立集。 \n \n                                                                                                     C、 极大团是唯一的。 \n \n                                                                         D、 所有极大团的大小是一样的。 \n \n                                                 AB 在补图中，相邻与不相邻对换，所以极大团对应补图的极大独立集；极大团的大小不必相同。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的极大团下列说法正确的是（）。 \n                                                                                 A、 极大团是图G的顶点集的非空子集。 \n \n                                                                                                                                         B、 S是G的极大团当且仅当S是图G的补图的极大独立集。 \n \n                                                                                                     C、 极大团是唯一的。 \n \n                                                                         D、 所有极大团的大小是一样的。 \n \n                                                 AB 在补图中，相邻与不相邻对换，所以极大团对应补图的极大独立集；极大团的大小不必相同。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619113",
@@ -1586,7 +1623,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "AD",
       "answer": "AD",
@@ -1594,7 +1632,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的极小点覆盖，下列说法正确的是（）。 \n                                                                                 A、 最小点覆盖必是极小点覆盖。 \n \n                                                                                                     B、 最小点覆盖是唯一的。 \n \n                                                                         C、 图G的极小点覆盖的集合的大小是一样的。 \n \n                                                                                                             D、 任意的点覆盖必含一个极小点覆盖。 \n \n                                                                             AD 最小覆盖一定极小；从任意覆盖中不断删除冗余顶点，可以得到极小覆盖。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的极小点覆盖，下列说法正确的是（）。 \n                                                                                 A、 最小点覆盖必是极小点覆盖。 \n \n                                                                                                     B、 最小点覆盖是唯一的。 \n \n                                                                         C、 图G的极小点覆盖的集合的大小是一样的。 \n \n                                                                                                             D、 任意的点覆盖必含一个极小点覆盖。 \n \n                                                                             AD 最小覆盖一定极小；从任意覆盖中不断删除冗余顶点，可以得到极小覆盖。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619114",
@@ -1611,7 +1649,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "ABC",
       "answer": "ABC",
@@ -1619,7 +1658,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的极小点覆盖S,下列说法正确的是（）。 \n                                                                                 A、 S非空。 \n \n                                                                                                                                         B、 任意加入不在S中的非孤立结点后，至少有两个结点相邻。 \n \n                                                                                                                                         C、 任意去掉S中的任何结点之后，G中至少有一条边不与S中的结点关联。 \n \n                                                                                                     D、 去掉S中的某些点之后，S还是点覆盖。 \n \n                                                                         E、 图G的极小点覆盖是唯一的。 \n \n                                                 ABC 极小覆盖不能再删点；覆盖的补集独立，所以在其中加入一个非孤立点，必与原集合中的顶点相邻。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的极小点覆盖S,下列说法正确的是（）。 \n                                                                                 A、 S非空。 \n \n                                                                                                                                         B、 任意加入不在S中的非孤立结点后，至少有两个结点相邻。 \n \n                                                                                                                                         C、 任意去掉S中的任何结点之后，G中至少有一条边不与S中的结点关联。 \n \n                                                                                                     D、 去掉S中的某些点之后，S还是点覆盖。 \n \n                                                                         E、 图G的极小点覆盖是唯一的。 \n \n                                                 ABC 极小覆盖不能再删点；覆盖的补集独立，所以在其中加入一个非孤立点，必与原集合中的顶点相邻。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619115",
@@ -1636,7 +1675,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "ACEF",
       "answer": "ACEF",
@@ -1644,7 +1684,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的极大独立集S，下列说法正确的是（）。 \n                                                                                 A、 任意在S中加一个不在S中G的结点，加入的顶点必至少和S中的某个顶点相邻。 \n \n                                                                                                     B、 极大独立集是唯一的。 \n \n                                                                                                             C、 极大独立集不唯一。 \n \n                                                                                                     D、 最大独立集是唯一的。 \n \n                                                                                                             E、 图G 中的任意一条边，其中两个端点必不同时属于S. \n \n                                                                                                                                         F、 最大独立集必是一个极大独立集。 \n \n                                                                                                     G、 极大独立集必是一个最大独立集。 \n \n                                                 ACEF 极大独立集已无法加入新顶点，最大独立集必极大。平台将“不唯一”按一般可能性理解。 “极大独立集不唯一”应理解为一般可以不唯一；若当成对所有图的断言，无边图只有一个极大独立集。平台参考为 ACEF。 图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的极大独立集S，下列说法正确的是（）。 \n                                                                                 A、 任意在S中加一个不在S中G的结点，加入的顶点必至少和S中的某个顶点相邻。 \n \n                                                                                                     B、 极大独立集是唯一的。 \n \n                                                                                                             C、 极大独立集不唯一。 \n \n                                                                                                     D、 最大独立集是唯一的。 \n \n                                                                                                             E、 图G 中的任意一条边，其中两个端点必不同时属于S. \n \n                                                                                                                                         F、 最大独立集必是一个极大独立集。 \n \n                                                                                                     G、 极大独立集必是一个最大独立集。 \n \n                                                 ACEF 极大独立集已无法加入新顶点，最大独立集必极大。平台将“不唯一”按一般可能性理解。 “极大独立集不唯一”应理解为一般可以不唯一；若当成对所有图的断言，无边图只有一个极大独立集。平台参考为 ACEF。 图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619116",
@@ -1661,7 +1701,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "ABD",
       "answer": "ABD",
@@ -1669,7 +1710,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的独立集S,下列说法正确的是（）。 \n                                                                                 A、 S是非空子集。 \n \n                                                                                                                                         B、 S中任意两个结点都不相邻。 \n \n                                                                                                     C、 S中的结点可以相邻。 \n                                                                                                             D、 S可能为图G的顶点集。 \n \n                                                                             ABD 独立集任意两顶点不相邻；无边图的整个顶点集也独立。平台采用非空独立集的约定。 平台将独立集限定为非空子集，平台参考为 ABD；部分图论教材允许空独立集，此时 A 不成立。 图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "关于图G的独立集S,下列说法正确的是（）。 \n                                                                                 A、 S是非空子集。 \n \n                                                                                                                                         B、 S中任意两个结点都不相邻。 \n \n                                                                                                     C、 S中的结点可以相邻。 \n                                                                                                             D、 S可能为图G的顶点集。 \n \n                                                                             ABD 独立集任意两顶点不相邻；无边图的整个顶点集也独立。平台采用非空独立集的约定。 平台将独立集限定为非空子集，平台参考为 ABD；部分图论教材允许空独立集，此时 A 不成立。 图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619117",
@@ -1686,7 +1727,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "ABCDE",
       "answer": "ABCDE",
@@ -1694,7 +1736,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "下列选项中是下图极小点覆盖的有（）？ \n \n                                                                                 A、 \n \n                                                                                                                                         B、 \n                                                                                                                                         C、 \n                                                                                                                                         D、 \n                                                                                                                                         E、 \n                                                                             ABCDE 五个集合均为极小点覆盖：它们分别是五个极大独立集的补集。E 虽较大，但每个顶点均有一条连向 v₄ 的边使其不可删除。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "下列选项中是下图极小点覆盖的有（）？ \n \n                                                                                 A、 \n \n                                                                                                                                         B、 \n                                                                                                                                         C、 \n                                                                                                                                         D、 \n                                                                                                                                         E、 \n                                                                             ABCDE 五个集合均为极小点覆盖：它们分别是五个极大独立集的补集。E 虽较大，但每个顶点均有一条连向 v₄ 的边使其不可删除。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405619118",
@@ -1711,7 +1753,8 @@
       "courseName": "图论",
       "section": "graph:5.1",
       "sourceIds": [
-        "chapter-5.1"
+        "chapter-5.1",
+        "graph-work-independent"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -1719,7 +1762,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "S是图G的极大独立集当且仅当V(G)-S是图G的极小点覆盖。  对 独立集与点覆盖互为补集；无法增加独立集顶点，等价于无法删去覆盖顶点。  图论章节测验 · 5.1 独立集、覆盖与团"
+      "searchText": "S是图G的极大独立集当且仅当V(G)-S是图G的极小点覆盖。  对 独立集与点覆盖互为补集；无法增加独立集顶点，等价于无法删去覆盖顶点。  图论章节测验 · 5.1 独立集、覆盖与团 图论独立作业 · 独立集"
     },
     {
       "id": "405618713",
@@ -1736,7 +1779,8 @@
       "courseName": "图论",
       "section": "graph:5.2",
       "sourceIds": [
-        "chapter-5.2"
+        "chapter-5.2",
+        "graph-work-dominating"
       ],
       "platformAnswer": "BC",
       "answer": "BC",
@@ -1744,7 +1788,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的支配集S，下列说法正确的是（  ）。 \n                                             A、 支配集可以是空集。 \n \n                                                                                                             B、 图G中不属于S的任意以一个结点至少与S中的某个结点相邻。 \n \n                                                                                                                                         C、 图G若含孤立结点u，则u必定属于S。 \n \n                                                                                                     D、 若结点v不在S里，则与v相邻的结点集与S相交为空。 \n \n                                                 BC 集合外的每个顶点需与集合内某点相邻；孤立顶点无法由别的顶点支配，必须自行入选。  图论章节测验 · 5.2 支配集"
+      "searchText": "关于图G的支配集S，下列说法正确的是（  ）。 \n                                             A、 支配集可以是空集。 \n \n                                                                                                             B、 图G中不属于S的任意以一个结点至少与S中的某个结点相邻。 \n \n                                                                                                                                         C、 图G若含孤立结点u，则u必定属于S。 \n \n                                                                                                     D、 若结点v不在S里，则与v相邻的结点集与S相交为空。 \n \n                                                 BC 集合外的每个顶点需与集合内某点相邻；孤立顶点无法由别的顶点支配，必须自行入选。  图论章节测验 · 5.2 支配集 图论独立作业 · 支配集"
     },
     {
       "id": "405618714",
@@ -1761,7 +1805,8 @@
       "courseName": "图论",
       "section": "graph:5.2",
       "sourceIds": [
-        "chapter-5.2"
+        "chapter-5.2",
+        "graph-work-dominating"
       ],
       "platformAnswer": "BCEF",
       "answer": "BCEF",
@@ -1769,7 +1814,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于图G的极小支配集说法正确的是（）。 \n                                             A、 极小支配集是唯一的。 \n \n                                                                                                             B、 最小支配集是极小支配集。 \n \n                                                                                                                                         C、 若G是没有孤立结点的图，且是极小支配集，则V(G)-S也是支配集。 \n \n                                                                                                     D、 最小支配集是唯一的。 \n \n                                                                                                             E、 支配数是最小支配集的集合的大小。 \n \n                                                                                                                                         F、 每个极大独立集是一个极小支配集。 \n \n                                                                             BCEF 最小支配集必极小；无孤立顶点时极小支配集的补集也支配；极大独立集是极小支配集。  图论章节测验 · 5.2 支配集"
+      "searchText": "关于图G的极小支配集说法正确的是（）。 \n                                             A、 极小支配集是唯一的。 \n \n                                                                                                             B、 最小支配集是极小支配集。 \n \n                                                                                                                                         C、 若G是没有孤立结点的图，且是极小支配集，则V(G)-S也是支配集。 \n \n                                                                                                     D、 最小支配集是唯一的。 \n \n                                                                                                             E、 支配数是最小支配集的集合的大小。 \n \n                                                                                                                                         F、 每个极大独立集是一个极小支配集。 \n \n                                                                             BCEF 最小支配集必极小；无孤立顶点时极小支配集的补集也支配；极大独立集是极小支配集。  图论章节测验 · 5.2 支配集 图论独立作业 · 支配集"
     },
     {
       "id": "405618715",
@@ -1786,7 +1831,8 @@
       "courseName": "图论",
       "section": "graph:5.2",
       "sourceIds": [
-        "chapter-5.2"
+        "chapter-5.2",
+        "graph-work-dominating"
       ],
       "platformAnswer": "ABCD",
       "answer": "ABCD",
@@ -1794,7 +1840,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "关于下图的支配集中下述说法正确的是（）。 \n \n                                                                                 A、 是支配集。 \n \n                                                                                                                                         B、 是支配集。 \n \n                                                                                                                                         C、 是支配集。 \n \n                                                                                                                                         D、 是极小支配集。 \n \n                                                                             ABCD 中心顶点支配全部顶点，另两组覆盖外部顶点的邻域；交替选择的三个外圈顶点组成极小支配集。  图论章节测验 · 5.2 支配集"
+      "searchText": "关于下图的支配集中下述说法正确的是（）。 \n \n                                                                                 A、 是支配集。 \n \n                                                                                                                                         B、 是支配集。 \n \n                                                                                                                                         C、 是支配集。 \n \n                                                                                                                                         D、 是极小支配集。 \n \n                                                                             ABCD 中心顶点支配全部顶点，另两组覆盖外部顶点的邻域；交替选择的三个外圈顶点组成极小支配集。  图论章节测验 · 5.2 支配集 图论独立作业 · 支配集"
     },
     {
       "id": "405618716",
@@ -1811,7 +1857,8 @@
       "courseName": "图论",
       "section": "graph:5.2",
       "sourceIds": [
-        "chapter-5.2"
+        "chapter-5.2",
+        "graph-work-dominating"
       ],
       "platformAnswer": "对",
       "answer": "对",
@@ -1819,7 +1866,7 @@
       "validationStatus": "full_marks",
       "answerHtml": "",
       "references": [],
-      "searchText": "二部图G(X,Y)中，X和Y都是支配集。  对 无孤立顶点的二部图中，每一侧的顶点都由另一侧邻点支配。平台接受“对”，题面未写出孤立顶点的限制。 有孤立顶点时，另一部集不能支配该点。平台答案为“对”，通常需要增加无孤立顶点的前提。 图论章节测验 · 5.2 支配集"
+      "searchText": "二部图G(X,Y)中，X和Y都是支配集。  对 无孤立顶点的二部图中，每一侧的顶点都由另一侧邻点支配。平台接受“对”，题面未写出孤立顶点的限制。 有孤立顶点时，另一部集不能支配该点。平台答案为“对”，通常需要增加无孤立顶点的前提。 图论章节测验 · 5.2 支配集 图论独立作业 · 支配集"
     },
     {
       "id": "405618846",
@@ -2683,6 +2730,41 @@
       "course": "crypto",
       "kind": "discussion",
       "questionCount": 1
+    },
+    "graph-work-connectivity": {
+      "id": "graph-work-connectivity",
+      "title": "图论独立作业 · 图的连通性",
+      "course": "graph",
+      "kind": "standalone",
+      "questionCount": 6
+    },
+    "graph-work-matrices": {
+      "id": "graph-work-matrices",
+      "title": "图论独立作业 · 图的矩阵表示",
+      "course": "graph",
+      "kind": "standalone",
+      "questionCount": 12
+    },
+    "graph-work-euler-hamilton": {
+      "id": "graph-work-euler-hamilton",
+      "title": "图论独立作业 · 欧拉图与哈密尔顿图",
+      "course": "graph",
+      "kind": "standalone",
+      "questionCount": 13
+    },
+    "graph-work-independent": {
+      "id": "graph-work-independent",
+      "title": "图论独立作业 · 独立集",
+      "course": "graph",
+      "kind": "standalone",
+      "questionCount": 12
+    },
+    "graph-work-dominating": {
+      "id": "graph-work-dominating",
+      "title": "图论独立作业 · 支配集",
+      "course": "graph",
+      "kind": "standalone",
+      "questionCount": 4
     }
   },
   "summary": {
@@ -2690,7 +2772,10 @@
     "graph": 93,
     "crypto": 4,
     "checkedAnswers": 92,
-    "referenceAnswers": 4
+    "referenceAnswers": 4,
+    "standaloneAssignments": 10,
+    "standaloneOccurrences": 67,
+    "discussions": 2
   },
   "notes": "公开复习资料：保留题目、参考解答与题目出处，移除账号、个人作答过程和个人评分记录。"
 }
